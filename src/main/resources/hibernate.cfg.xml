@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <property name="dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="connection.url">jdbc:mysql://localhost:3306/oshan?createDatabaseIfNotExist=true</property>
+        <property name="connection.username">root</property>
+        <property name="connection.password">mysql</property>
+        <property name="connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hbm2ddl.auto">update</property>
+
+            <!-- create - drop exting table and create new   -->
+            <!-- update - new collom add unama aupdate karana eka thama meya karanne-->
+            <!-- create-drop - application eka start karankota table create karanwa applictaion eka stop krddi table tikd drop krala dnawa-->
+            <!-- validate - class ekai dtababase eke table ekai hriyatama match wenawada blnawa -->
+
+        <!-- <mapping resource="employee.hbm.xml"/>-->
+
+        <!-- Property File -->
+
+    </session-factory>
+</hibernate-configuration>
